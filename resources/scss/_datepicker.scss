@@ -1,0 +1,32 @@
+.datepicker-dropdown{
+    background-color: $body-color-dark;
+}
+
+.datepicker table tr td,
+.datepicker table tr th {
+    color: $body-color-light;
+}
+
+.datepicker table tr .day:hover,
+.datepicker table tr .year:hover,
+.datepicker table tr .year.focused,
+.datepicker table tr .month:hover,
+.datepicker table tr .month.focused,
+.datepicker table tr .prev:hover,
+.datepicker table tr .next:hover,
+.datepicker table tr .datepicker-switch:hover {
+    background-color: #FF453A !important;
+    color: $body-color-light !important;
+}
+
+.datepicker table tr td.day.active {
+    background-color: #FF453A;
+    color: $body-color-light;
+}
+
+.calendar-icon {
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+}

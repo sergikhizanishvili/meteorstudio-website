@@ -1,0 +1,246 @@
+/* General rules */
+body.theme-light,
+body.theme-light .mobile-menu-wrapper {
+    background-color: $body-color-light;
+    color: $body-color-dark;
+    .greyed {
+        opacity: 0.5;
+    }
+}
+
+body.theme-dark,
+body.theme-dark .mobile-menu-wrapper {
+    background-color: $body-color-dark;
+    color: $body-color-light;
+    .greyed {
+        opacity: 0.5;
+    }
+}
+
+body.theme-light .object-light {
+    display: none;
+}
+
+body.theme-light .object-dark {
+    display: initial;
+}
+
+body.theme-dark .object-light {
+    display: initial;
+}
+
+body.theme-dark .object-dark {
+    display: none;
+}
+
+body.theme-light a,
+body.theme-light .icon-btn {
+    color: $body-color-dark;
+    &.greyed {
+        opacity: 0.5;
+    }
+}
+
+body.theme-dark a,
+body.theme-dark .icon-btn {
+    color: $body-color-light;
+    &.greyed {
+        opacity: 0.5;
+    }
+}
+
+/* Header rules override */
+.header-light {
+    color: $body-color-light !important;
+}
+
+.header-dark {
+    color: $body-color-dark !important;
+}
+
+.header-light .object-light {
+    display: initial !important;
+}
+
+.header-light .object-dark {
+    display: none !important;
+}
+
+.header-dark .object-light {
+    display: none !important;
+}
+
+.header-dark .object-dark {
+    display: initial !important;
+}
+
+.header-light a,
+.header-light .icon-btn {
+    color: $body-color-light !important;
+    &.greyed {
+        opacity: 0.5;
+    }
+}
+
+.header-dark a,
+.header-dark .icon-btn {
+    color: $body-color-dark !important;
+    &.greyed {
+        opacity: 0.5;
+    }
+}
+
+/* Misc */
+body.theme-light .switcher-btn {
+    opacity: 1;
+    &.dark-mode {
+        opacity: 0.5;
+    }
+}
+
+body.theme-dark .switcher-btn {
+    opacity: 1;
+    &.light-mode {
+        opacity: 0.5;
+    }
+}
+
+body.theme-light .form-control,
+body.theme-light .form-select {
+    border-bottom: 2px solid rgba($body-color-dark, 0.5);
+    color: $body-color-dark;
+    &::placeholder {
+        color: rgba($body-color-dark, 0.5);
+    }
+}
+
+body.theme-dark .form-control,
+body.theme-dark .form-select {
+    border-bottom: 2px solid rgba($body-color-light, 0.5);
+    color: $body-color-light;
+    &::placeholder {
+        color: rgba($body-color-light, 0.5);
+    }
+}
+
+body.theme-light .btn-primary {
+    @include button-variant(
+        $body-color-dark,
+        $body-color-dark,
+        #ffffff,
+        $body-color-dark,
+        $body-color-dark,
+        #ffffff,
+        $body-color-dark,
+        $body-color-dark,
+        #ffffff,
+        #EAECEE,
+        #EAECEE,
+        #959C9D
+    );
+}
+
+body.theme-light .btn-primary {
+    color: #ffffff !important;
+}
+
+body.theme-dark .btn-primary {
+    @include button-variant(
+        $body-color-light,
+        $body-color-light,
+        #181818,
+        $body-color-light,
+        $body-color-light,
+        #181818,
+        $body-color-light,
+        $body-color-light,
+        #181818,
+        #EAECEE,
+        #EAECEE,
+        #959C9D
+    );
+}
+
+body.theme-dark .btn-primary {
+    color: #181818 !important;
+}
+
+body.theme-light .modal-content {
+    background-color: $body-color-light;
+}
+
+body.theme-dark .modal-content {
+    background-color: $body-color-dark;
+}
+
+body.theme-light input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="reset"]):not([type="button"]):not([type="file"]),
+body.theme-light select,
+body.theme-light textarea {
+    background-color: $body-color-light;
+    color: $body-color-dark;
+    &::placeholder {
+        color: rgba($body-color-dark, 0.5);
+    }
+    &:focus {
+        background-color: $body-color-light;
+        color: $body-color-dark;
+    }
+}
+
+body.theme-dark input,
+body.theme-dark select,
+body.theme-dark textarea {
+    background-color: $body-color-dark;
+    color: $body-color-light;
+    &::placeholder {
+        color: rgba($body-color-light, 0.5);
+    }
+    &:focus {
+        background-color: $body-color-dark;
+        color: $body-color-light;
+    }
+}
+
+body.theme-light .dropdown-menu.bs {
+    background-color: $body-color-light;
+    color: $body-color-dark;
+    border: 1px solid rgba($body-color-dark, 0.5);
+}
+
+body.theme-dark .dropdown-menu.bs {
+    background-color: $body-color-dark;
+    color: $body-color-light;
+    border: 1px solid rgba($body-color-light, 0.5);
+}
+
+body.theme-light .swiper-pagination-bullet {
+    background: rgba($body-color-dark, 0.5) !important;
+}
+
+body.theme-dark .swiper-pagination-bullet {
+    background: rgba($body-color-light, 0.5) !important;
+}
+
+body.theme-light .swiper-pagination-bullet-active {
+    background: $body-color-dark !important;
+}
+
+body.theme-dark .swiper-pagination-bullet-active {
+    background: $body-color-light !important;
+}
+
+body.theme-light .sep {
+    border: 1px solid $body-color-dark;
+}
+
+body.theme-dark .sep {
+    border: 1px solid $body-color-light;
+}
+
+body.theme-light .week-program-swiper-mob .single-week-event {
+    border-right: 2px solid $body-color-dark;
+}
+
+body.theme-dark .week-program-swiper-mob .single-week-event {
+    border-right: 2px solid $body-color-light;
+}

@@ -1,0 +1,47 @@
+{
+    "key": "group_65269393452bc",
+    "title": "Post",
+    "fields": [
+        {
+            "key": "field_65269393509ac",
+            "label": "Gallery",
+            "name": "gallery",
+            "aria-label": "",
+            "type": "photo_gallery",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "fields[": {
+                "edit_modal": "Default",
+                "images_limit": "",
+                "remove_edit_button": "No",
+                "remove_delete_button": "No"
+            },
+            "edit_modal": "Default"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "post"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1697026987
+}

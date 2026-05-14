@@ -1,0 +1,16 @@
+.was-validated .form-control:invalid, .form-control.is-invalid,
+.was-validated .form-control:invalid:focus, .form-control.is-invalid:focus {
+    background-image: none !important;
+    border-bottom: 2px solid #FF453A !important;
+    box-shadow: none !important;
+}
+
+.invalid-feedback {
+    color: #FF453A !important;
+}
+
+.form-error {
+    padding: 1rem;
+    text-align: center;
+    color: #FF453A;
+}

@@ -1,0 +1,195 @@
+a,
+.btn-link {
+    text-decoration: none;
+}
+
+.icon-btn,
+.icon-btn:hover,
+.icon-btn:focus {
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    outline: none;
+    background-color: transparent;
+    background: none;
+}
+
+.header-inner {
+    height: 4rem;
+    z-index: 9;
+}
+
+#openMobileMenu,
+#closeMobileMenu {
+    width: 2rem;
+    height: auto;
+}
+
+.logo {
+    width: 5.25rem;
+    height: auto;
+}
+
+.lust {
+    height: 1rem;
+    width: auto;
+}
+
+.logo,
+.lust {
+    position: relative;
+}
+
+.verification-btn {
+    font-size: 1rem;
+}
+
+.mobile-menu-wrapper {
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    display: none;
+    z-index: 999;
+}
+
+.header-bg {
+    height: 4rem;
+    width: 100%;
+    position: absolute;
+}
+
+.header-bg video,
+.header-bg img {
+    height: 4rem;
+    width: 100%;
+    object-fit: cover;
+}
+
+.primary-navigation,
+.verification-btn {
+    top: auto;
+    position: relative;
+}
+
+.switcher-btn {
+    line-height: 0.5;
+    margin-top: 0.5rem;
+}
+
+.radio-videos iframe {
+    width: 100%;
+    max-width: 100%;
+    height: 7rem;
+}
+
+.podcast iframe {
+    width: 100%;
+    max-width: 100%;
+    height: 40vh;
+}
+
+.grecaptcha-badge {
+    visibility: hidden;
+}
+
+.list-poster {
+    transition: 0.5s;
+}
+
+.list-poster:hover {
+    transform: scale(1.1);
+}
+
+.tes-pagination li a.dis {
+    pointer-events: none;
+}
+
+.tes-pagination li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+}
+
+.swiper-pagination-bullet {
+    border-radius: 0 !important;
+}
+
+.swiper-pagination-bullet-active {
+    width: 2rem !important;
+}
+
+.random-track iframe,
+.resident-video iframe {
+    max-width: 100%;
+    width: 100%;
+}
+
+.front-5 {
+    letter-spacing: 2px;
+}
+
+.entry-title {
+    margin-top: -5px;
+}
+
+.resident-icon {
+    width: 1.5rem;
+    height: auto;
+}
+
+@media (min-width: 768px) {
+
+    .header-inner {
+        height: 6.5rem;
+    }
+
+    #openMobileMenu,
+    #closeMobileMenu {
+        width: 2.5rem;
+    }
+
+    .header-bg,
+    .header-bg video,
+    .header-bg img {
+        height: 6.5rem;
+    }
+
+    .radio-videos iframe {
+        height: 10rem;
+    }
+}
+
+@media (min-width: 1200px) {
+
+    .header-inner {
+        height: 9rem;
+    }
+
+    .logo {
+        width: 10rem;
+    }
+
+    .lust {
+        height: 1.5rem;
+    }
+
+    .verification-btn {
+        font-size: 1.25rem;
+    }
+
+    .header-bg,
+    .header-bg video,
+    .header-bg img {
+        height: 8.5rem;
+    }
+
+    .primary-navigation,
+    .verification-btn {
+        top: -5px;
+    }
+}
